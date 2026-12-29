@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java 注释规范"
+  short_description: "编写或修改 Java 代码时，按规范维护中文 Javadoc 和方法内注释"
+  default_prompt: "使用 $java-comment-standard 为本次新增的 Java 代码补全注释。"
