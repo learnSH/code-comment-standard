@@ -1,5 +1,5 @@
 ---
-name: java-comment-standard
+name: code-comment-standard
 description: 仅在编写或修改 Java 或 Python 源码、测试代码及其注释（含 Javadoc 和 docstring）时使用。只阅读、解释、排查或评审代码而不改写时不使用。普通对话、文档写作和其他语言的代码任务不使用。
 ---
 

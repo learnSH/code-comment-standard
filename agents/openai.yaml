@@ -1,4 +1,4 @@
 interface:
-  display_name: "Java 与 Python 注释规范"
+  display_name: "code-comment-standard"
   short_description: "编写或修改 Java 或 Python 代码时，维护中文 Javadoc、文档字符串和代码注释"
-  default_prompt: "使用 $java-comment-standard 为本次新增的 Java 或 Python 代码补全注释。"
+  default_prompt: "使用 $code-comment-standard 为本次新增的 Java 或 Python 代码补全注释。"
